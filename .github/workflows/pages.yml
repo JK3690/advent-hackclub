@@ -1,4 +1,4 @@
-name: Deploy day-7
+name: Deploy Day-7
 on:
   push:
     branches: [main]
@@ -20,6 +20,6 @@ jobs:
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: 'day-7'
+          path: 'Day-7'
       - id: deployment
         uses: actions/deploy-pages@v4
